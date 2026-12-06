@@ -1,5 +1,5 @@
 {
-  "last_fetched": "2026-12-06T03:59:16.895708",
+  "last_fetched": "2026-12-06T13:12:08.509046",
   "source": "TradingView (actuals/forecast) + Official schedule + FF fallback",
   "schema_version": 2,
   "whitelist": [
@@ -121,6 +121,27 @@
       "source": "TradingView economic calendar",
       "source_url": "http://www.bls.gov/",
       "provider_title": "Non Farm Payrolls"
+    },
+    {
+      "id": "fed_rate_2026-12-09",
+      "whitelist_id": "fed_rate",
+      "date": "2026-12-09",
+      "time_utc": "19:00",
+      "event": "FOMC Interest Rate Decision",
+      "currency": "USD",
+      "impact": "HIGH",
+      "day_color": "yellow",
+      "forecast": "4.25%",
+      "previous": "4.00%",
+      "actual": "",
+      "delta": null,
+      "delta_display": "",
+      "result": "",
+      "unit": "",
+      "verified": true,
+      "source": "Forex Factory",
+      "source_url": "",
+      "provider_title": "Federal Funds Rate"
     },
     {
       "id": "us_cpi_mom_2026-12-10",

@@ -1,5 +1,5 @@
 {
-  "last_fetched": "2026-12-08T12:51:55.409103",
+  "last_fetched": "2026-12-08T23:50:51.853162",
   "source": "TradingView (actuals/forecast) + Official schedule + FF fallback",
   "schema_version": 2,
   "whitelist": [
@@ -268,6 +268,27 @@
       "source": "TradingView economic calendar",
       "source_url": "http://www.ons.gov.uk/",
       "provider_title": "Inflation Rate YoY"
+    },
+    {
+      "id": "us_nfp_2027-01-08",
+      "whitelist_id": "us_nfp",
+      "date": "2027-01-08",
+      "time_utc": "13:30",
+      "event": "Non-Farm Payrolls (NFP)",
+      "currency": "USD",
+      "impact": "HIGH",
+      "day_color": "orange",
+      "forecast": "",
+      "previous": "-6",
+      "actual": "",
+      "delta": null,
+      "delta_display": "",
+      "result": "",
+      "unit": "",
+      "verified": true,
+      "source": "TradingView economic calendar",
+      "source_url": "http://www.bls.gov/",
+      "provider_title": "Non Farm Payrolls"
     }
   ]
 }

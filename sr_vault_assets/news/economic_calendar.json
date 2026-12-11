@@ -1,5 +1,5 @@
 {
-  "last_fetched": "2026-12-11T04:33:44.646726",
+  "last_fetched": "2026-12-11T21:20:47.982284",
   "source": "TradingView (actuals/forecast) + Official schedule + FF fallback",
   "schema_version": 2,
   "whitelist": [
@@ -194,7 +194,7 @@
       "currency": "GBP",
       "impact": "HIGH",
       "day_color": "yellow",
-      "forecast": "",
+      "forecast": "2.9%",
       "previous": "2.8%",
       "actual": "",
       "delta": null,
@@ -215,7 +215,7 @@
       "currency": "GBP",
       "impact": "HIGH",
       "day_color": "yellow",
-      "forecast": "3.9%",
+      "forecast": "3.7%",
       "previous": "3.6%",
       "actual": "",
       "delta": null,

@@ -1,5 +1,5 @@
 {
-  "last_fetched": "2026-12-23T16:42:01.031484",
+  "last_fetched": "2026-12-23T21:36:54.971464",
   "source": "TradingView (actuals/forecast) + Official schedule + FF fallback",
   "schema_version": 2,
   "whitelist": [
@@ -236,7 +236,7 @@
       "currency": "USD",
       "impact": "HIGH",
       "day_color": "orange",
-      "forecast": "63",
+      "forecast": "70",
       "previous": "-6",
       "actual": "",
       "delta": null,
